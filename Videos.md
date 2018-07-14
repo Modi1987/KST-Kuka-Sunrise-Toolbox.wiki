@@ -1,6 +1,6 @@
 # Videos demos:
 
-* [Real time control of KUKA iiwa from Vrep simulator using MATLAB and KST](https://youtu.be/2vK5BGIS1h4)
+* Real time control of KUKA iiwa from Vrep simulator using MATLAB and KST, [Click here](https://youtu.be/2vK5BGIS1h4).
 
 * Real time control of KUKA iiwa using space mouse:
 
