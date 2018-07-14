@@ -1,32 +1,14 @@
 # Videos demos:
 
-* Real time control of KUKA iiwa from Vrep simulator using MATLAB and KST, [Click here](https://youtu.be/2vK5BGIS1h4).
+* Real time control of KUKA iiwa from Vrep simulator using MATLAB and KST, [click here](https://youtu.be/2vK5BGIS1h4).
 
-* Real time control of KUKA iiwa using space mouse, [Click here](https://youtu.be/-KjZGUkJzZM)
+* Real time control of KUKA iiwa using space mouse, [click here](https://youtu.be/-KjZGUkJzZM)
 
-* Control iiwa using Skeleton data from Kinect and KST:
+* Control iiwa using Skeleton data from Kinect and KST, [click here](https://www.youtube.com/watch?v=2S-z3WCAAAU)
 
-https://www.youtube.com/watch?v=2S-z3WCAAAU
+* Real time control of KUKA iiwa using a game controller, [click here](https://youtu.be/8Tp4HIdlK00) and [here](https://www.youtube.com/watch?v=e3TOJo15qSg)
 
-* Real time conotrol of KUKA iiwa using a game controller:
-
-https://youtu.be/8Tp4HIdlK00
-
-https://www.youtube.com/watch?v=e3TOJo15qSg
-
-* Real time conotrol of collision avoidance cell:
-
-https://www.youtube.com/watch?v=s0uUsSoDoxM&t=42s
-
-https://www.youtube.com/watch?v=mHhYHzWPqCc
-
-https://www.youtube.com/watch?v=eh5s8PTe5VM
-
-https://www.youtube.com/watch?v=xrr78QzLHaU
-
-https://youtu.be/kM7J85ZNpA8
-
-https://youtu.be/dP3wdmO9wpc
+* Real time control of collision avoidance cell, [click here](https://www.youtube.comwatch?v=s0uUsSoDoxM&t=42s), or [here](https://www.youtube.com/watch?v=mHhYHzWPqCc), or [here](https://www.youtube.com/watch?v=eh5s8PTe5VM), or [here](https://www.youtube.com/watch?v=xrr78QzLHaU), or [here](https://youtu.be/kM7J85ZNpA8), or [here](https://youtu.be/dP3wdmO9wpc).
 
 
 
