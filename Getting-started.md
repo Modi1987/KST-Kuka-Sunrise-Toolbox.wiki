@@ -35,3 +35,4 @@ Once is running, the toolbox can be used to connect to the robot from Matlab, no
 
 Regarding the Matlab client side of the KST toolbox, this client is written using Matlab scripting language, the main programming class of the Matlab client of the KST is the [KST.m](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/blob/master/Matlab_client/KST.m) class, a wrapper class that wraps the various functions offered by KST toolbox, the user can use this class to control the robot from Matlab.
 
+More info on how to use the toolbox is available in the [User's manual](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/blob/master/KST_User's_Guide.pdf) document.
