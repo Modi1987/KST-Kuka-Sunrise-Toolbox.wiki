@@ -33,6 +33,6 @@ The server is a multi-threaded Java application that runs inside the robot contr
 
 Once is running, the toolbox can be used to connect to the robot from Matlab, notice that the server application has a time out of 60 seconds by default, if a connection was not established during this time interval the server will turn off automatically. You shall restart it manually before trying to connect, this time interval can be changed disabled using the steps available in the following [video tutorial](https://youtu.be/qJfWActqFrE).
 
-Regarding the Matlab client side of the KST toolbox, this client is written using Matlab scripting language, the main programming class of the Matlab client of the KST is the [KST.m](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/blob/master/Matlab_client/KST.m) class, a wrapper class that wraps the various functions offered by KST toolbox, the user can use this class to control the robot from Matlab.
+Regarding the Matlab client side of the KST toolbox, this client is written using Matlab scripting language, the main programming class of the toolbox is the [KST.m](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/blob/master/Matlab_client/KST.m) class, a wrapper class that wraps the various functions offered by KST toolbox, the user can use this class to control the robot from Matlab.
 
 More info on how to use the toolbox is available in the [User's manual](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/blob/master/KST_User's_Guide.pdf) document.
