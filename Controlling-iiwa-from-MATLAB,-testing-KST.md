@@ -4,7 +4,7 @@ The repository of the toolbox is provided with several practical examples. To te
 
 In this tutorial the user is going to move the EEF of the robot in arcs by running the example [KSTclass_Tutorial_examples.m](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/blob/master/Matlab_client/KSTclass_Tutorial_circles.m) by following the steps:
 1. Make sure that you have followed the steps in the [Getting started](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/wiki/Getting-started) page.
-2. On a PC the is paired to the robot controller on the port X66. Open Matlab, and change the working directory of Matlab to the folder [Matlab_client](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/tree/master/Matlab_client).
+2. On a PC that is paired to the robot controller on the port X66. Open Matlab, and change the working directory of Matlab to the folder [Matlab_client](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/tree/master/Matlab_client).
 3. Open the file [KSTclass_Tutorial_examples.m](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/blob/master/Matlab_client/KSTclass_Tutorial_circles.m).
 4. Make sure that you substitute the correct IP of your iiwa controller into the line shown in the following figure:
 
