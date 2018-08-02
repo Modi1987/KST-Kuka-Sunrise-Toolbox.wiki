@@ -25,7 +25,7 @@ The following software packages are required:
 
 ## 3 Architecture of KST
 
-The KST has a client server architecture, demonstrated in the following figure
+The KST has a client server architecture, demonstrated in the following figure:
 ![](/WikiImagesKSTarcetecture.png)
 
 The server is a multi-threaded Java application that runs inside the robot controller. Before starting to utilize the toolbox the user shall synchronize the server application into the robot controller, this server application is available in the folder [KUKA_Sunrise_server_source_code](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/tree/master/KUKA_Sunrise_server_source_code) of the repository, a step by step instruction on how to synchronize the server application into the controller of the robot is demonstrated in the document [Import KST to SunriseWorkbench.pdf](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/blob/master/Import%20KST%20to%20SunriseWorkbench.pdf). After being synchronized the user shall run the server application from the teach pendant of the robot as shown in the following figure:
