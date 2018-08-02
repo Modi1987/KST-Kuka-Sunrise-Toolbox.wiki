@@ -1,6 +1,6 @@
 # Controlling IIWA from Matlab, testing KST
 
-The repository of the toolbox is provided with several practical examples. To test the KST you can run one of the script examples provided in the repository for controlling KUKA iiwa.
+The repository of the toolbox is provided with several practical examples. To test the KST, control KUKA iiwa from Matlab, you can run one of the script examples provided in the repository.
 
 In this tutorial the user is going to move the EEF of the robot in arcs by running the example [KSTclass_Tutorial_examples.m](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/blob/master/Matlab_client/KSTclass_Tutorial_circles.m) by following the steps:
 1. Make sure that you have followed the steps in the [Getting started](https://github.com/Modi1987/KST-Kuka-Sunrise-Toolbox/wiki/Getting-started) page.
